@@ -7,13 +7,14 @@
 
 | フォルダ | URL | 中身 |
 |---|---|---|
-| `docs/index.md`・`docs/_posts/` | https://akihiko.shirai.as/dhgs/ | 入口と、2021〜2023 年度の記録（Jekyll） |
+| `docs/index.html` | https://akihiko.shirai.as/dhgs/ | 入口 |
+| `docs/archive/`・`docs/_posts/` | https://akihiko.shirai.as/dhgs/archive/ | 2021〜2025 年度の記録（Jekyll。以前の入口と講義の記事） |
 | `docs/vr/` | https://akihiko.shirai.as/dhgs/vr/ | テクノロジー特論D（人工現実）。ポートフォリオの作例 |
 | `docs/vr/25/` | https://akihiko.shirai.as/dhgs/vr/25/ | DHGSVR25 受講生ポートフォリオ |
 | `docs/vr/26/` | https://akihiko.shirai.as/dhgs/vr/26/ | DHGSVR26 授業ページ。`portfolio/` は課題3 の紹介 |
 | `docs/cail/26/` | https://akihiko.shirai.as/dhgs/cail/26/ | クリエイティブAIラボ CAIL26（NobelEngine） |
 
-URL は小文字が正本です。以前の `/DHGSVR/…`、`/DHGS/VR`、`/DHGS/CAIL`、`/dhgs/dhgsvr26/` は、Cloudflare 側の転送で新しい URL へ送ります。
+URL は小文字が正本です。以前の `/DHGSVR/…`、`/DHGS/VR`、`/DHGS/CAIL`、`/dhgs/dhgsvr26/`、`/dhgs/VR21/…` は、Cloudflare 側の転送で新しい URL へ送ります。
 
 ## 経緯（2026-12-19 の統合）
 
