@@ -360,4 +360,4 @@ AIエージェントを本格的に業務に組み込んでいるチームにと
 
 ---
 
-このブログ記事は DHGSVR25 ポートフォリオサイト https://akihiko.shirai.as/DHGSVR/DHGSVR25/ の制作過程で、Claude Code + Entire CLI を使いながら書かれました。記事自体の編集過程もEntireのチェックポイントとして記録されています。
+このブログ記事は DHGSVR25 ポートフォリオサイト https://akihiko.shirai.as/dhgs/vr/25/ の制作過程で、Claude Code + Entire CLI を使いながら書かれました。記事自体の編集過程もEntireのチェックポイントとして記録されています。

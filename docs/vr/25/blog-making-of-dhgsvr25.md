@@ -2,7 +2,7 @@
 
 デジタルハリウッド大学大学院「先端テクノロジー特論：人工現実」の受講生ポートフォリオサイト（DHGSVR25）を制作した過程をまとめます。
 
-公開URL: https://akihiko.shirai.as/DHGSVR/DHGSVR25/
+公開URL: https://akihiko.shirai.as/dhgs/vr/25/
 
 ## サイトの進化
 

@@ -94,7 +94,7 @@
 ### 日本語
 1. **公開前に学生に一言確認する。**
 2. エージェントが実行: `npm run validate` → `git add` → `git commit` → `git push origin main`。
-3. push すると CI が検証し、合格すれば **GitHub Pages へ自動デプロイ**。数分後に https://kaitas.github.io/CAIL26/ に反映。
+3. push すると CI が検証する。公開は白井が行い、そのあと https://akihiko.shirai.as/dhgs/cail/26/ に反映される（自動では出ない）。
 4. URL を学生に共有して、友達にも遊んでもらえると伝える。
 
 > **これらのコマンドはエージェントが実行する。学生にやらせない。**
@@ -106,7 +106,7 @@
 ### 中文
 1. **发布前先跟学生确认一句。**
 2. 助手执行：`npm run validate` → `git add` → `git commit` → `git push origin main`。
-3. push 后 CI 校验，通过即 **自动部署到 GitHub Pages**，几分钟后更新到 https://kaitas.github.io/CAIL26/。
+3. push 后 CI 校验。由白井发布，之后更新到 https://akihiko.shirai.as/dhgs/cail/26/ （不会自动发布）。
 4. 把网址分享给学生，告诉她可以发给朋友一起玩。
 
 ---

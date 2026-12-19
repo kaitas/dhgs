@@ -15,18 +15,18 @@
 ## 1. このプロジェクトは何か / 这个项目是什么
 
 ### 日本語
-NobelEngine は、**ビルド不要の単一HTMLファイル**で動くノベルゲームエンジン兼「同人誌づくりシミュレーター」です。GitHub Pages で公開されています。
+NobelEngine は、**ビルド不要の単一HTMLファイル**で動くノベルゲームエンジン兼「同人誌づくりシミュレーター」です。https://akihiko.shirai.as/dhgs/cail/26/ で公開されています（2026-12-19 に kaitas/dhgs の `docs/cail/26/` へ移設。GitHub Pages は使いません）。
 
 - **最終目標**: DHGS_CAIL の留学生（プログラミング経験ゼロ）が、このリポジトリを使って **自分だけのキャラクターと物語を持つスマホ用ノベルゲーム** を作ること。プレイヤーはゲームの中で同人誌を作りながら、**本物の印刷用語**（トンボ／塗り足し／奥付／RGB→CMYK／オンデマンド印刷／PP加工／ノド／国会図書館納本／確定申告 など）を学びます。
 - **役割分担**: 学生は **クリエイティブ・ディレクター**（キャラデザイン・ストーリー・扱う印刷トピックを決める人）。エージェントは **その意図を聞き取り、コードに翻訳する人**。学生はコードを読めない前提で進めてください。
-- 公開URL: https://kaitas.github.io/CAIL26/
+- 公開URL: https://akihiko.shirai.as/dhgs/cail/26/
 
 ### 中文
-NobelEngine 是一款 **无需构建、单个 HTML 文件** 即可运行的文字冒险游戏引擎兼「同人志制作模拟器」，通过 GitHub Pages 发布。
+NobelEngine 是一款 **无需构建、单个 HTML 文件** 即可运行的文字冒险游戏引擎兼「同人志制作模拟器」，发布在 https://akihiko.shirai.as/dhgs/cail/26/ （2026-12-19 迁移到 kaitas/dhgs 的 `docs/cail/26/`，不再使用 GitHub Pages）。
 
 - **最终目标**：DHGS_CAIL 的留学生（零编程经验）借助本仓库，做出 **一款拥有自己原创角色与故事的手机文字游戏**。玩家在游戏里一边制作同人志，一边学习 **真实的印刷术语**（裁切线／出血／版权页奥付／RGB→CMYK／数码印刷／PP 覆膜／订口／国会图书馆呈缴／个人所得税申报 等）。
 - **分工**：学生是 **创意总监**（决定角色设计、剧情、要讲哪些印刷主题）；助手负责 **倾听她的想法并把它翻译成代码**。请始终假设学生看不懂代码。
-- 公开地址：https://kaitas.github.io/CAIL26/
+- 公开地址：https://akihiko.shirai.as/dhgs/cail/26/
 
 ---
 
@@ -103,12 +103,12 @@ NobelEngine 是一款 **无需构建、单个 HTML 文件** 即可运行的文�
 5. **画像は `assets/` に置き `<img>` で参照する。** （CDN 配信や、画像をローカル JS/CSS として読み込むのは禁止。`gen_samples.py` の出力先 `assets/samples/` を使う）。
 6. **HTML 健全性**: `<html>`/`<body>` の開閉対応、非空であること。
 
-**CI/CD（コードは git の push で公開される）**
+**CI と公開（push では公開されない。公開は白井が行う）**
 
 | トリガー | 実行 | ワークフロー |
 |---|---|---|
-| Pull Request / `main` 以外への push | **検証のみ** | `.github/workflows/ci.yml` |
-| `main` への push / 手動実行 | **検証 → 合格時のみ Pages へ自動デプロイ** | `.github/workflows/deploy-pages.yml` |
+| Pull Request / `main` への push（`docs/cail/26/` の変更） | **検証のみ** | リポジトリ直下の `.github/workflows/ci.yml` |
+| 公開 | 白井が Cloudflare へ配信する | `kaitas/cf-shirai-as` の台本 |
 
 ローカル検証（CI と同一）: `npm run validate`（= `node scripts/validate.mjs`）。**ビルド工程はありません。**
 
@@ -120,12 +120,12 @@ NobelEngine 是一款 **无需构建、单个 HTML 文件** 即可运行的文�
 5. **图片放在 `assets/` 并用 `<img>` 引用。**（禁止走 CDN，也禁止把图片当本地 JS/CSS 加载；用 `gen_samples.py` 的输出目录 `assets/samples/`。）
 6. **HTML 健全性**：`<html>`/`<body>` 开闭配对、文件非空。
 
-**CI/CD（代码通过 git push 发布）**
+**CI 与发布（push 不会自动发布，由白井发布）**
 
 | 触发 | 执行 | 工作流 |
 |---|---|---|
-| Pull Request / 非 `main` 分支的 push | **仅校验** | `.github/workflows/ci.yml` |
-| push 到 `main` / 手动运行 | **校验 → 通过后自动部署到 Pages** | `.github/workflows/deploy-pages.yml` |
+| Pull Request / push 到 `main`（修改 `docs/cail/26/`） | **仅校验** | 仓库根目录的 `.github/workflows/ci.yml` |
+| 发布 | 由白井发布到 Cloudflare | `kaitas/cf-shirai-as` 的脚本 |
 
 本地校验（与 CI 相同）：`npm run validate`（= `node scripts/validate.mjs`）。**没有构建步骤。**
 
@@ -151,8 +151,8 @@ NobelEngine 是一款 **无需构建、单个 HTML 文件** 即可运行的文�
 2. **編集する**: `index.html` を直接編集。ja を足したら **必ず zh も** 足す（逆も同様）。
 3. **検証する**: `npm run validate` を実行し、**緑（合格）になるまで** 直す。
 4. **確認してもらう**: ローカルで `npm run serve`（→ http://localhost:8000/）か、左の `#game-screen` プレビューを学生に見せる。
-5. **公開する（要確認）**: 学生に一声かけてから `git add` → `git commit` → `git push origin main`。push で CI が検証し、合格すれば自動デプロイ。
-6. **デプロイ確認**: GitHub Actions が緑になり、https://kaitas.github.io/CAIL26/ に反映されたか見る。
+5. **公開する（要確認）**: 学生に一声かけてから `git add` → `git commit` → `git push origin main`。push で CI が検証する。公開は白井が行う。
+6. **確認**: GitHub Actions が緑になったか見る。https://akihiko.shirai.as/dhgs/cail/26/ への反映は白井の配信後。
 
 > コミットメッセージ末尾の Co-Authored-By 等、リポジトリ規約に従うこと。push・公開の前は必ず確認を取ること。
 
@@ -161,8 +161,8 @@ NobelEngine 是一款 **无需构建、单个 HTML 文件** 即可运行的文�
 2. **改**：直接编辑 `index.html`。加了日文就 **一定要同时加中文**（反之亦然）。
 3. **校验**：运行 `npm run validate`，**改到全绿（通过）** 为止。
 4. **请她确认**：本地用 `npm run serve`（→ http://localhost:8000/），或把左侧 `#game-screen` 预览拿给学生看。
-5. **发布（需确认）**：先跟学生打声招呼，再 `git add` → `git commit` → `git push origin main`。push 触发 CI 校验，通过即自动部署。
-6. **确认部署**：等 GitHub Actions 变绿，看是否已更新到 https://kaitas.github.io/CAIL26/。
+5. **发布（需确认）**：先跟学生打声招呼，再 `git add` → `git commit` → `git push origin main`。push 触发 CI 校验。由白井发布。
+6. **确认**：等 GitHub Actions 变绿。https://akihiko.shirai.as/dhgs/cail/26/ 在白井发布后更新。
 
 > 遵守仓库规范（如提交信息末尾的 Co-Authored-By 等）。push / 发布之前务必先征得同意。
 

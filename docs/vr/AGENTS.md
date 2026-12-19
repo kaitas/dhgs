@@ -3,7 +3,7 @@
 ## Project Structure & Module Organization
 - Root holds the static site entry point `index.html`; content is currently lightweight and in Japanese.  
 - `README.md` documents the Markdown learnings that accompany the portfolio.  
-- `.github/workflows/static.yml` deploys the entire repo to GitHub Pages on pushes to `main`. Keep additional assets (images, CSS, JS) alongside `index.html` or in subfolders like `assets/` for clarity.
+- 2026-12-19 に kaitas/dhgs の `docs/vr/` へ移設。画像・CSS・JS は `index.html` の隣か `assets/` などのサブフォルダに置く。
 
 ## Build, Test, and Development Commands
 - No build step is required; the site ships as plain HTML.  
@@ -25,5 +25,4 @@
 - Pull requests should include: a short summary, screenshots for visual changes, steps to reproduce/verify, and links to related issues or tasks. Keep diffs small and focused.
 
 ## Deployment Notes
-- GitHub Actions deploys on every push to `main` via `.github/workflows/static.yml`; no manual steps are needed.  
-- Verify the Pages URL from the workflow run output after merges and roll back by reverting the offending commit if a deploy introduces a regression.
+- 2026-12-19 に kaitas/dhgs の `docs/vr/` へ移設。GitHub Pages は使わず、公開は kaitas/cf-shirai-as の台本で白井が行う（リポジトリ直下の AGENTS.md を参照）。  

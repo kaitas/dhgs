@@ -1,8 +1,19 @@
+---
+layout: home
+title: DHGS
+---
 ## デジタルハリウッド大学大学院
 
 ![Image](https://akihiko.shirai.as/dhgs/assets/202111-avatars.png)
 
 [DCM修士とは](https://gs.dhw.ac.jp/education/dcm/) 
+
+## 授業とラボのページ
+
+- [テクノロジー特論D（人工現実）DHGSVR26](vr/26/) — 2026年度の授業ページ。[課題3 ポートフォリオ紹介](vr/26/portfolio/)
+- [DHGSVR25 受講生ポートフォリオ](vr/25/) — 2025年度
+- [人工現実（DHGSVR）の手本サイト](vr/) — ポートフォリオの作例
+- [クリエイティブAIラボ CAIL26「NobelEngine」](cail/26/) — 2026年度ラボプロジェクトの制作物
 
 ## 2025年度ラボプロジェクト「クリエイティブAIラボ」(CAIL25)
 

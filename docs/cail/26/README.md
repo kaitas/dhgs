@@ -1,15 +1,13 @@
 # NobelEngine — クラシック判事＆同人誌製作・ナラティブ設計スイート
 
-[![Deploy to GitHub Pages](https://github.com/kaitas/CAIL26/actions/workflows/deploy-pages.yml/badge.svg)](https://github.com/kaitas/CAIL26/actions/workflows/deploy-pages.yml)
-
 プレイヤーの「知らない（Unknown）」という認知状態を、ゲーム内の「探求」「検証」を経て「到達（Resolution）」へ深化させる体験設計（Narrativeデザイン）を検証する、**ビルド不要の単一HTMLゲームエンジン兼シミュレーター**です。中学生が同人誌製作で直面するリアルな諸問題（トンボ／予算計算／奥付義務／国会図書館納本／税務）を、体験の深度に比例してタスクが急増する「タスク雪崩（Task Avalanche）」として可視化します。
 
-## 🚀 公開URL（GitHub Pages）
+## 🚀 公開URL
 
-- **エンジン本体**: https://kaitas.github.io/CAIL26/
-- **開発・拡張ポータル**: https://kaitas.github.io/CAIL26/nobelengine_agents_portal.html
+- **エンジン本体**: https://akihiko.shirai.as/dhgs/cail/26/
+- **開発・拡張ポータル**: https://akihiko.shirai.as/dhgs/cail/26/nobelengine_agents_portal.html
 
-> `main` への push で GitHub Actions が **検証（CI）→ 自動デプロイ（CD）** を実行します（`.github/workflows/deploy-pages.yml`）。
+> 2026-12-19 に [kaitas/dhgs](https://github.com/kaitas/dhgs) の `docs/cail/26/` へ移しました。PR では CI が検証し、公開（Cloudflare）は白井が行います。
 
 ## 🔄 CI/CD パイプライン
 
@@ -17,8 +15,8 @@
 
 | トリガー | 実行内容 | ワークフロー |
 |---|---|---|
-| Pull Request / `main` 以外への push | **検証のみ**（マージ前チェック） | `.github/workflows/ci.yml` |
-| `main` への push / 手動実行 | **検証（CI）→ Pages デプロイ（CD）**（検証失敗時はデプロイしない） | `.github/workflows/deploy-pages.yml` |
+| Pull Request / `main` への push（`docs/cail/26/` の変更） | **検証のみ** | リポジトリ直下の `.github/workflows/ci.yml` |
+| 公開 | 検証に通ったものを、白井が Cloudflare へ配信する（自動では出ない） | `kaitas/cf-shirai-as` の台本 |
 
 検証スクリプト `scripts/validate.mjs`（依存ゼロ）の検査項目:
 

@@ -1,7 +1,43 @@
-# DHGS - デジタルハリウッド大学大学院
+# DHGS — デジタルハリウッド大学大学院の授業とラボ
 
-## DHGSVR21
+白井暁彦が担当する授業とラボプロジェクトの公開サイトです。
+公開先は https://akihiko.shirai.as/dhgs/ （Cloudflare Workers Static Assets）。
 
-## デジタルハリウッド大学大学院
+## 置き場と URL
 
-[デジタルハリウッド大学大学院](https://gs.dhw.ac.jp/education/dcm/) 
+| フォルダ | URL | 中身 |
+|---|---|---|
+| `docs/index.md`・`docs/_posts/` | https://akihiko.shirai.as/dhgs/ | 入口と、2021〜2023 年度の記録（Jekyll） |
+| `docs/vr/` | https://akihiko.shirai.as/dhgs/vr/ | テクノロジー特論D（人工現実）。ポートフォリオの作例 |
+| `docs/vr/25/` | https://akihiko.shirai.as/dhgs/vr/25/ | DHGSVR25 受講生ポートフォリオ |
+| `docs/vr/26/` | https://akihiko.shirai.as/dhgs/vr/26/ | DHGSVR26 授業ページ。`portfolio/` は課題3 の紹介 |
+| `docs/cail/26/` | https://akihiko.shirai.as/dhgs/cail/26/ | クリエイティブAIラボ CAIL26（NobelEngine） |
+
+URL は小文字が正本です。以前の `/DHGSVR/…`、`/DHGS/VR`、`/DHGS/CAIL`、`/dhgs/dhgsvr26/` は、Cloudflare 側の転送で新しい URL へ送ります。
+
+## 経緯（2026-12-19 の統合）
+
+別々だった公開リポジトリを、履歴ごとここへ集めました。
+
+- [kaitas/DHGSVR](https://github.com/kaitas/DHGSVR)（`main` と `dhgsvr26`）→ `docs/vr/`
+- [kaitas/CAIL26](https://github.com/kaitas/CAIL26) → `docs/cail/26/`
+- `kaitas/kaitas.github.io` の `dhgs/dhgsvr26/` → `docs/vr/26/portfolio/`
+
+## 手元で確かめる
+
+```sh
+docker run --rm -v "$PWD/docs":/srv/jekyll:ro -v "$PWD/_site/dhgs":/out jekyll/builder:4 \
+  sh -c 'gem install jekyll-theme-cayman jekyll-paginate --no-document -q; jekyll build --disable-disk-cache -s /srv/jekyll -d /out'
+python3 -m http.server 8000 --directory _site   # http://localhost:8000/dhgs/
+```
+
+`docs/vr/` と `docs/cail/` の中は素の HTML なので、ビルドではそのまま写されます。
+
+## 公開する
+
+GitHub Pages は使いません。`main` に入れたあと、[kaitas/cf-shirai-as](https://github.com/kaitas/cf-shirai-as)（非公開）の
+`scripts/build-akihiko-20261027.sh --deploy` が、このリポジトリを `akihiko.shirai.as/dhgs/` として配信します。
+
+## 置かないもの
+
+受講生の名簿・成績・文字起こし、Zoom のパスコード、API キー。受講生の作品は本人の了解を取ってから載せます。

@@ -1,0 +1,23 @@
+name: CI (CAIL26 validate)
+
+# docs/cail/26（NobelEngine）のガードレール検査。ほかの場所の変更では走らせない。
+on:
+  pull_request:
+    paths: ['docs/cail/26/**', '.github/workflows/ci.yml']
+  push:
+    branches: [main]
+    paths: ['docs/cail/26/**', '.github/workflows/ci.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+      - run: node docs/cail/26/scripts/validate.mjs
