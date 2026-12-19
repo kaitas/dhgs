@@ -1,0 +1,18 @@
+# akihiko.shirai.as/dhgs/ として配信する（Cloudflare Workers Static Assets。ビルドは kaitas/cf-shirai-as の台本）。
+title: DHGS
+description: デジタルハリウッド大学大学院 白井暁彦の授業とラボ
+url: https://akihiko.shirai.as
+baseurl: /dhgs
+theme: jekyll-theme-cayman
+show_excerpts: true
+collections:
+  posts:
+    output: true
+    layout: post
+plugins:
+  - jekyll-paginate
+# サイトに出さないもの（開発用のファイル）
+exclude:
+  - _data.zip
+  - archive/cail26-nobelengine/scripts
+  - archive/cail26-nobelengine/package.json

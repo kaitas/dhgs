@@ -5,7 +5,7 @@ description: 杉山先生へ クレアクトでの視線入力装置レポート
 categories: OpenMojo
 preview: https://akihiko.shirai.as/dhgs/assets/202111-avatars.png
 author: aki
-permalink: /OpenMojo/20220325
+permalink: /archive/OpenMojo/20220325
 ---
 
 杉山先生お疲れ様です白井です。今日はクレアクトさんに来て視線入力を試してきました。このレポートは Google Docs の音声入力だけで入力しています。校正は鈴木さんに任せますが、修正した場所は鈴木さんが提案モードで入れてくれるので、もともとの入力がそのまま入っています。ここの環境は五反田駅前のジョナサンです。周りはめちゃめちゃうるさいです。

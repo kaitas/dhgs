@@ -1,8 +1,20 @@
+---
+layout: home
+title: DHGS 過去の記録（2021〜2025年度）
+permalink: /archive/
+---
+
+> 2021〜2025年度の記録です。いまの授業とラボのページは [DHGS トップ](/dhgs/) へ。
+
 ## デジタルハリウッド大学大学院
 
 ![Image](https://akihiko.shirai.as/dhgs/assets/202111-avatars.png)
 
 [DCM修士とは](https://gs.dhw.ac.jp/education/dcm/) 
+
+## 2026年度のサンプル
+
+- [NobelEngine（ノベルゲームエンジンのサンプル）](cail26-nobelengine/) — クリエイティブAIラボ CAIL26 で使った作例
 
 ## 2025年度ラボプロジェクト「クリエイティブAIラボ」(CAIL25)
 
@@ -64,7 +76,7 @@ https://dhgs.shirai.as/blog/
 
 - [2022年度 ラボプロジェクト実施方針](https://gs.dhw.ac.jp/uploads/labproject.pdf)
 - [ガイダンスは 2022年4月23日 (土) 14:00-15:00 を予定しております](https://twitter.com/o_ob/status/1496132127787991040?s=20&t=f-0XRRVndIA1qkLFmcFSAQ)
-- [以下詳細](https://akihiko.shirai.as/dhgs/VR21/MMEL22)
+- [以下詳細](https://akihiko.shirai.as/dhgs/archive/VR21/MMEL22)
 
 ## DHGSVR21-先端テクノロジー特論D(人工現実) 
 
