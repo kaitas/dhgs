@@ -15,18 +15,18 @@
 ## 1. このプロジェクトは何か / 这个项目是什么
 
 ### 日本語
-NobelEngine は、**ビルド不要の単一HTMLファイル**で動くノベルゲームエンジン兼「同人誌づくりシミュレーター」です。https://akihiko.shirai.as/dhgs/cail/26/ で公開されています（2026-12-19 に kaitas/dhgs の `docs/cail/26/` へ移設。GitHub Pages は使いません）。
+NobelEngine は、**ビルド不要の単一HTMLファイル**で動くノベルゲームエンジン兼「同人誌づくりシミュレーター」です。https://akihiko.shirai.as/dhgs/archive/cail26-nobelengine/ で公開されています（2026-12-19 に kaitas/dhgs の `docs/archive/cail26-nobelengine/` へ移設。GitHub Pages は使いません）。
 
 - **最終目標**: DHGS_CAIL の留学生（プログラミング経験ゼロ）が、このリポジトリを使って **自分だけのキャラクターと物語を持つスマホ用ノベルゲーム** を作ること。プレイヤーはゲームの中で同人誌を作りながら、**本物の印刷用語**（トンボ／塗り足し／奥付／RGB→CMYK／オンデマンド印刷／PP加工／ノド／国会図書館納本／確定申告 など）を学びます。
 - **役割分担**: 学生は **クリエイティブ・ディレクター**（キャラデザイン・ストーリー・扱う印刷トピックを決める人）。エージェントは **その意図を聞き取り、コードに翻訳する人**。学生はコードを読めない前提で進めてください。
-- 公開URL: https://akihiko.shirai.as/dhgs/cail/26/
+- 公開URL: https://akihiko.shirai.as/dhgs/archive/cail26-nobelengine/
 
 ### 中文
-NobelEngine 是一款 **无需构建、单个 HTML 文件** 即可运行的文字冒险游戏引擎兼「同人志制作模拟器」，发布在 https://akihiko.shirai.as/dhgs/cail/26/ （2026-12-19 迁移到 kaitas/dhgs 的 `docs/cail/26/`，不再使用 GitHub Pages）。
+NobelEngine 是一款 **无需构建、单个 HTML 文件** 即可运行的文字冒险游戏引擎兼「同人志制作模拟器」，发布在 https://akihiko.shirai.as/dhgs/archive/cail26-nobelengine/ （2026-12-19 迁移到 kaitas/dhgs 的 `docs/archive/cail26-nobelengine/`，不再使用 GitHub Pages）。
 
 - **最终目标**：DHGS_CAIL 的留学生（零编程经验）借助本仓库，做出 **一款拥有自己原创角色与故事的手机文字游戏**。玩家在游戏里一边制作同人志，一边学习 **真实的印刷术语**（裁切线／出血／版权页奥付／RGB→CMYK／数码印刷／PP 覆膜／订口／国会图书馆呈缴／个人所得税申报 等）。
 - **分工**：学生是 **创意总监**（决定角色设计、剧情、要讲哪些印刷主题）；助手负责 **倾听她的想法并把它翻译成代码**。请始终假设学生看不懂代码。
-- 公开地址：https://akihiko.shirai.as/dhgs/cail/26/
+- 公开地址：https://akihiko.shirai.as/dhgs/archive/cail26-nobelengine/
 
 ---
 
@@ -107,7 +107,7 @@ NobelEngine 是一款 **无需构建、单个 HTML 文件** 即可运行的文�
 
 | トリガー | 実行 | ワークフロー |
 |---|---|---|
-| Pull Request / `main` への push（`docs/cail/26/` の変更） | **検証のみ** | リポジトリ直下の `.github/workflows/ci.yml` |
+| Pull Request / `main` への push（`docs/archive/cail26-nobelengine/` の変更） | **検証のみ** | リポジトリ直下の `.github/workflows/ci.yml` |
 | 公開 | 白井が Cloudflare へ配信する | `kaitas/cf-shirai-as` の台本 |
 
 ローカル検証（CI と同一）: `npm run validate`（= `node scripts/validate.mjs`）。**ビルド工程はありません。**
@@ -124,7 +124,7 @@ NobelEngine 是一款 **无需构建、单个 HTML 文件** 即可运行的文�
 
 | 触发 | 执行 | 工作流 |
 |---|---|---|
-| Pull Request / push 到 `main`（修改 `docs/cail/26/`） | **仅校验** | 仓库根目录的 `.github/workflows/ci.yml` |
+| Pull Request / push 到 `main`（修改 `docs/archive/cail26-nobelengine/`） | **仅校验** | 仓库根目录的 `.github/workflows/ci.yml` |
 | 发布 | 由白井发布到 Cloudflare | `kaitas/cf-shirai-as` 的脚本 |
 
 本地校验（与 CI 相同）：`npm run validate`（= `node scripts/validate.mjs`）。**没有构建步骤。**
@@ -152,7 +152,7 @@ NobelEngine 是一款 **无需构建、单个 HTML 文件** 即可运行的文�
 3. **検証する**: `npm run validate` を実行し、**緑（合格）になるまで** 直す。
 4. **確認してもらう**: ローカルで `npm run serve`（→ http://localhost:8000/）か、左の `#game-screen` プレビューを学生に見せる。
 5. **公開する（要確認）**: 学生に一声かけてから `git add` → `git commit` → `git push origin main`。push で CI が検証する。公開は白井が行う。
-6. **確認**: GitHub Actions が緑になったか見る。https://akihiko.shirai.as/dhgs/cail/26/ への反映は白井の配信後。
+6. **確認**: GitHub Actions が緑になったか見る。https://akihiko.shirai.as/dhgs/archive/cail26-nobelengine/ への反映は白井の配信後。
 
 > コミットメッセージ末尾の Co-Authored-By 等、リポジトリ規約に従うこと。push・公開の前は必ず確認を取ること。
 
@@ -162,7 +162,7 @@ NobelEngine 是一款 **无需构建、单个 HTML 文件** 即可运行的文�
 3. **校验**：运行 `npm run validate`，**改到全绿（通过）** 为止。
 4. **请她确认**：本地用 `npm run serve`（→ http://localhost:8000/），或把左侧 `#game-screen` 预览拿给学生看。
 5. **发布（需确认）**：先跟学生打声招呼，再 `git add` → `git commit` → `git push origin main`。push 触发 CI 校验。由白井发布。
-6. **确认**：等 GitHub Actions 变绿。https://akihiko.shirai.as/dhgs/cail/26/ 在白井发布后更新。
+6. **确认**：等 GitHub Actions 变绿。https://akihiko.shirai.as/dhgs/archive/cail26-nobelengine/ 在白井发布后更新。
 
 > 遵守仓库规范（如提交信息末尾的 Co-Authored-By 等）。push / 发布之前务必先征得同意。
 

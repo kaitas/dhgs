@@ -14,5 +14,5 @@ plugins:
 # サイトに出さないもの（開発用のファイル）
 exclude:
   - _data.zip
-  - cail/26/scripts
-  - cail/26/package.json
+  - archive/cail26-nobelengine/scripts
+  - archive/cail26-nobelengine/package.json

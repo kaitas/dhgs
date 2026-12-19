@@ -4,10 +4,10 @@
 
 ## 🚀 公開URL
 
-- **エンジン本体**: https://akihiko.shirai.as/dhgs/cail/26/
-- **開発・拡張ポータル**: https://akihiko.shirai.as/dhgs/cail/26/nobelengine_agents_portal.html
+- **エンジン本体**: https://akihiko.shirai.as/dhgs/archive/cail26-nobelengine/
+- **開発・拡張ポータル**: https://akihiko.shirai.as/dhgs/archive/cail26-nobelengine/nobelengine_agents_portal.html
 
-> 2026-12-19 に [kaitas/dhgs](https://github.com/kaitas/dhgs) の `docs/cail/26/` へ移しました。PR では CI が検証し、公開（Cloudflare）は白井が行います。
+> 2026-12-19 に [kaitas/dhgs](https://github.com/kaitas/dhgs) の `docs/archive/cail26-nobelengine/` へ移しました。PR では CI が検証し、公開（Cloudflare）は白井が行います。
 
 ## 🔄 CI/CD パイプライン
 
@@ -15,7 +15,7 @@
 
 | トリガー | 実行内容 | ワークフロー |
 |---|---|---|
-| Pull Request / `main` への push（`docs/cail/26/` の変更） | **検証のみ** | リポジトリ直下の `.github/workflows/ci.yml` |
+| Pull Request / `main` への push（`docs/archive/cail26-nobelengine/` の変更） | **検証のみ** | リポジトリ直下の `.github/workflows/ci.yml` |
 | 公開 | 検証に通ったものを、白井が Cloudflare へ配信する（自動では出ない） | `kaitas/cf-shirai-as` の台本 |
 
 検証スクリプト `scripts/validate.mjs`（依存ゼロ）の検査項目:

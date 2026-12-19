@@ -12,16 +12,16 @@
 | `docs/vr/` | （`/dhgs/vr/` は入口へ転送） | テクノロジー特論D（人工現実）の素材。`assets/`（入口と共用の CSS）、`code.html` ほか |
 | `docs/vr/25/` | https://akihiko.shirai.as/dhgs/vr/25/ | DHGSVR25 受講生ポートフォリオ |
 | `docs/vr/26/portfolio/` | https://akihiko.shirai.as/dhgs/vr/26/portfolio/ | DHGSVR26 課題3 ポートフォリオ紹介。授業の案内ページは置いていない（下書きは kaitas/DHGSVR の `dhgsvr26` ブランチと、このリポジトリの履歴にある） |
-| `docs/cail/26/` | https://akihiko.shirai.as/dhgs/cail/26/ | クリエイティブAIラボ CAIL26（NobelEngine） |
+| `docs/archive/cail26-nobelengine/` | https://akihiko.shirai.as/dhgs/archive/cail26-nobelengine/ | NobelEngine（CAIL26 で使ったサンプル。旧 kaitas/CAIL26）。CAIL26 の成果のページは、まだ無い（`/dhgs/cail/` は空けてある） |
 
-URL は小文字が正本です。以前の `/DHGSVR/…`、`/DHGS/VR`、`/DHGS/CAIL`、`/dhgs/dhgsvr26/`、`/dhgs/VR21/…` は、Cloudflare 側の転送で新しい URL へ送ります。
+URL は小文字が正本です（`/dhgs/vr/`、`/dhgs/cail/`）。以前の `/DHGSVR/…`、`/DHGS/VR`、`/DHGS/CAIL`、`/dhgs/dhgsvr26/`、`/dhgs/VR21/…` は、Cloudflare 側の転送で新しい URL へ送ります。
 
 ## 経緯（2026-12-19 の統合）
 
 別々だった公開リポジトリを、履歴ごとここへ集めました。
 
 - [kaitas/DHGSVR](https://github.com/kaitas/DHGSVR)（`main` と `dhgsvr26`）→ `docs/vr/`
-- [kaitas/CAIL26](https://github.com/kaitas/CAIL26) → `docs/cail/26/`
+- [kaitas/CAIL26](https://github.com/kaitas/CAIL26)（サンプル）→ `docs/archive/cail26-nobelengine/`
 - `kaitas/kaitas.github.io` の `dhgs/dhgsvr26/` → `docs/vr/26/portfolio/`
 
 ## 手元で確かめる

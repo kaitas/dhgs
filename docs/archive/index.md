@@ -12,6 +12,10 @@ permalink: /archive/
 
 [DCM修士とは](https://gs.dhw.ac.jp/education/dcm/) 
 
+## 2026年度のサンプル
+
+- [NobelEngine（ノベルゲームエンジンのサンプル）](cail26-nobelengine/) — クリエイティブAIラボ CAIL26 で使った作例
+
 ## 2025年度ラボプロジェクト「クリエイティブAIラボ」(CAIL25)
 
 （1）原則　木曜日8限 21:00～22:30
