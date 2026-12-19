@@ -7,11 +7,11 @@
 
 | フォルダ | URL | 中身 |
 |---|---|---|
-| `docs/index.html` | https://akihiko.shirai.as/dhgs/ | 入口 |
+| `docs/index.html` | https://akihiko.shirai.as/dhgs/ | 入口。白井のポートフォリオ（履歴書）サイト。授業でつくるサイトの手本でもある |
 | `docs/archive/`・`docs/_posts/` | https://akihiko.shirai.as/dhgs/archive/ | 2021〜2025 年度の記録（Jekyll。以前の入口と講義の記事） |
-| `docs/vr/` | https://akihiko.shirai.as/dhgs/vr/ | テクノロジー特論D（人工現実）。ポートフォリオの作例 |
+| `docs/vr/` | （`/dhgs/vr/` は入口へ転送） | テクノロジー特論D（人工現実）の素材。`assets/`（入口と共用の CSS）、`code.html` ほか |
 | `docs/vr/25/` | https://akihiko.shirai.as/dhgs/vr/25/ | DHGSVR25 受講生ポートフォリオ |
-| `docs/vr/26/` | https://akihiko.shirai.as/dhgs/vr/26/ | DHGSVR26 授業ページ。`portfolio/` は課題3 の紹介 |
+| `docs/vr/26/portfolio/` | https://akihiko.shirai.as/dhgs/vr/26/portfolio/ | DHGSVR26 課題3 ポートフォリオ紹介。授業の案内ページは置いていない（下書きは kaitas/DHGSVR の `dhgsvr26` ブランチと、このリポジトリの履歴にある） |
 | `docs/cail/26/` | https://akihiko.shirai.as/dhgs/cail/26/ | クリエイティブAIラボ CAIL26（NobelEngine） |
 
 URL は小文字が正本です。以前の `/DHGSVR/…`、`/DHGS/VR`、`/DHGS/CAIL`、`/dhgs/dhgsvr26/`、`/dhgs/VR21/…` は、Cloudflare 側の転送で新しい URL へ送ります。
